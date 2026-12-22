@@ -11,18 +11,5 @@
     "imageUrl": null,
     "imagePath": null,
     "createdAt": "2026-11-05T18:31:20.281Z"
-  },
-  {
-    "id": "1793668861736",
-    "title": "Christmas Concert",
-    "date": "Saturday, December 19, 2026",
-    "time": "5:30 PM",
-    "dateISO": "2026-12-20T01:18:00.000Z",
-    "timeISO": "2026-12-20T00:30:00.000Z",
-    "venue": "",
-    "description": "Come & celebrate Christ with praise and worship!",
-    "imageUrl": "https://raw.githubusercontent.com/Adwoa08/miracle-rock-church-events/main/images/1793668859088.jpg",
-    "imagePath": "images/1793668859088.jpg",
-    "createdAt": "2026-11-03T01:21:01.736Z"
   }
 ]
